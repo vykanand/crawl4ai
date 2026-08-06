@@ -1,0 +1,4 @@
+crawl4ai>=0.9.0
+# chardet 6.x ships mypyc-compiled DLLs that Windows App Control blocks;
+# 5.2.0 is pure Python and avoids the DLL-load failure.
+chardet==5.2.0

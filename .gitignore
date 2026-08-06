@@ -141,3 +141,15 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# --- crawl4ai (Python/Docker) ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+output/
+crawl4ai.db
+
+# crawl4ai server secrets
+.llm.env
+!.llm.env.example
